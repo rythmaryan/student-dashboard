@@ -108,6 +108,7 @@
   /* ---------- HERO ---------- */
   .eyebrow{color:var(--gold); font-size:14.5px; letter-spacing:0.5px; text-transform:uppercase; margin-bottom:16px;}
   h1{font-size:44px; line-height:1.2; margin:0 0 16px; font-weight:800;}
+  h1.hero-oneline{font-size:clamp(18px, 2.6vw, 34px); white-space:nowrap;}
   h1 .dot-accent{color:var(--teal);}
   .hero-flex{display:flex; flex-direction:row; align-items:center; text-align:left; gap:40px;}
   .hero-logo{height:34px; width:auto; margin-bottom:4px;}
@@ -242,8 +243,8 @@
     <span class="prompt">Student Dashboard</span>
   </div>
   <nav>
-    <a id="nav-metrics-link" onclick="showView('metrics')">metrics</a>
-    <a id="nav-portfolios-link" onclick="showView('portfolios')">portfolios</a>
+    <a id="nav-metrics-link" onclick="showView('metrics')">Metrics</a>
+    <a id="nav-portfolios-link" onclick="showView('portfolios')">Portfolios</a>
     <a id="nav-viewer-link" onclick="showDashboard()" style="display:none;color:var(--teal);">← back to dashboard</a>
   </nav>
 </header>
@@ -261,7 +262,7 @@
         <div class="hero-flex">
           <div class="hero-content">
             <div class="eyebrow">Hello recruiter,</div>
-            <h1>Welcome to <span class="dot-accent">School of Computer Science</span></h1>
+            <h1 class="hero-oneline">Welcome to <span class="dot-accent">School of Computer Science</span> - UPES</h1>
           </div>
         </div>
       </div>
